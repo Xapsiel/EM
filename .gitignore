@@ -1,0 +1,12 @@
+# Binaries
+main
+
+# Environment variables
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Go dependencies
+vendor/
